@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>João Augusto</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+
+        <p>
+            Meu nome é João Augusto e sou estudante de Ciência da
+            Computação. Tenho interesse em programação,
+            desenvolvimento web e tecnologia.
+
+            Atualmente estou aprendendo HTML, CSS e JavaScript
+            para criar sites modernos e funcionais.
+        </p>
+    </section>
+
+    <section id="formacao">
+        <h2>Formação</h2>
+
+        <ul>
+            <li>Curso: Ciência da Computação</li>
+            <li>Instituição: UNINTER</li>
+            <li>Conhecimentos em HTML, CSS e JavaScript</li>
+            <li>Inglês básico</li>
+        </ul>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+
+        <div class="card">
+            <h3>Projeto 1</h3>
+            <p>Site pessoal desenvolvido com HTML e CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Projeto 2</h3>
+            <p>Formulário de cadastro utilizando HTML.</p>
+        </div>
+
+        <div class="card">
+            <h3>Projeto 3</h3>
+            <p>Calculadora simples utilizando JavaScript.</p>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+
+        <form id="formulario">
+            <input type="text" placeholder="Digite seu nome" required>
+
+            <input type="email" placeholder="Digite seu e-mail" required>
+
+            <textarea
+                placeholder="Digite sua mensagem"
+                required>
+            </textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+        </form>
+
+        <p id="mensagem"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 - João Augusto</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
